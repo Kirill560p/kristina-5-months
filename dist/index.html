@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="container">
+  <!-- Слайд 1: Текст признания -->
+  <div id="slide1" class="slide active">
+    <div class="card">
+      <div class="heart-icon">❤️</div>
+      <p class="main-text">
+        Я люблю тебя очень сильно, моя зайка! Я знаю, что мы часто ссоримся, но сегодня у нас <b>5 месяцев отношений</b>, и мне все равно, что у нас ссоры и холод. Без разницы — я понял, что хочу быть с тобой в любом состоянии. Я люблю тебя очень сильно!
+      </p>
+      <button class="next-btn" onclick="nextSlide(2)">Нажми сюда</button>
+    </div>
+  </div>
+
+  <!-- Слайд 2: Вопрос -->
+  <div id="slide2" class="slide">
+    <div class="card">
+      <h2>Ты прощаешь меня?</h2>
+      <div class="btn-group">
+        <button class="yes-btn" onclick="nextSlide(3)">Да</button>
+        <button id="noBtn" class="no-btn" onclick="sayNo()">Нет</button>
+      </div>
+      <p id="noMessage" class="no-text"></p>
+    </div>
+  </div>
+
+  <!-- Слайд 3: Финал -->
+  <div id="slide3" class="slide">
+    <div class="card">
+      <div class="heart-icon">🥰</div>
+      <h1>Спасибо!</h1>
+      <p class="main-text">
+        Я очень сильно люблю тебя, Кристиночка моя любимая! Ты самая лучшая. 
+        <b
+
+       <b>С 5 месяцами отношений! ❤️</b>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Фон с сердечками -->
+<div class="bg-hearts"></div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
